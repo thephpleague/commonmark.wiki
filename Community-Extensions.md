@@ -1,3 +1,3 @@
 Here's a list of CommonMark extensions you might find interesting:
 
-TODO
+* [Markua](https://github.com/dshafik/markua) - Markdown parser for PHP which intends to support the full Markua spec
